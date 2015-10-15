@@ -1,3 +1,6 @@
+# Sites
+- [Waffle.io site](http://waffle.io/MinorRoboticsTeam4/CoBot) (Issues tracking GitHub)
+
 # List of Tools used
 
 - GitHub (versioning)
