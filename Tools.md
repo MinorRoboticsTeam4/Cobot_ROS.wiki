@@ -6,6 +6,7 @@
 - GitHub (versioning)
 - Waffle.io (versioning
 - Astyle (C++ code formatter)
+- Doxygen (C++ Documentation creater)
 - Valgrind (C++ memory profiler)
 - Gtest (C++ Unit Testing)
 - Rostest (ROS Unit Testing)
