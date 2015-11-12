@@ -5,7 +5,6 @@
 
 - [Waffle.io](http://waffle.io) (versioning)
 - [Github-changelog-generator](https://github.com/skywinder/github-changelog-generator) (generate changelog from Github)
-- [Astyle Eclipse pluging](http://astyleclipse.sourceforge.net/) (C++ code formatter)
 - [Doxygen](http://www.stack.nl/~dimitri/doxygen/) (C++ Documentation creater)
 - [Valgrind](http://valgrind.org/) (C++ memory profiler)
 - [Gtest](https://github.com/google/googletest) (C++ Unit Testing)
