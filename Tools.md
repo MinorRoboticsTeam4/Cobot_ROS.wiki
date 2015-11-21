@@ -9,4 +9,5 @@
 - [Valgrind](http://valgrind.org/) (C++ memory profiler)
 - [Gtest](https://github.com/google/googletest) (C++ Unit Testing)
 - [Rostest](http://wiki.ros.org/rostest) (ROS Unit Testing)
-- [UmLet](http://www.umlet.com/) (UML Diagrams)
+- [UmLet](http://www.umlet.com/) (Simple UML Diagrams)
+- [WhiteStarUml](http://sourceforge.net/projects/whitestaruml/) (Advanced UML Diagrams)
