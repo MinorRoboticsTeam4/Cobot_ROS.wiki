@@ -13,7 +13,7 @@ This script is found in either the directory where you copied this repository co
 
 You can run this script by using the following in a terminal:
 ```shell
-bash project_setup.bash
+bash project_menu.bash
 ```
 ###Different tools
 When using the script the first time, it will say that you must run setup(option 5). In this menu, you can select in option 1(tools) what kind of tool this script must use.
@@ -29,18 +29,18 @@ The (preinstalled) catkin builds the packages one by one. This means that it can
 Catkin_tools has to installed separately but fortunately this script checks if you have it installed. If you have it not installed, it will ask if you want that the script will install it for you.
 
 ###Creating Workspace
-Start the "project_setup.bash" script (see above) and select the first option(Create workspace). In here you can select if you want a new or if you want to use an existing workspace. For both options, you have to type the full path name.(e.g. /home/user). 
+Start the "project_menu.bash" script (see above) and select the first option(Create workspace). In here you can select if you want a new or if you want to use an existing workspace. For both options, you have to type the full path name.(e.g. /home/user). 
 It will initialise the workspace(if it didn't existed) and it will move all files in the current directory to the workspace. This means that it will also move all git related stuff(if used) so you can use git from that directory.
 
 ##Build/Test/Install
-Start the "project_setup.bash" script (see above) and select either build,test or install. 
+Start the "project_menu.bash" script (see above) and select either build,test or install. 
 In all three menu's you get the option of either do it for all packages of for a specific package. 
 It will then run with the preselected tool(see above).
 
 ##How to use Eclipse
 
 ###Creating Eclipse project files
-Start the "project_setup.bash" script (see above) and use the first option(Create workspace). Then, select the third option(Create Eclipse project). 
+Start the "project_menu.bash" script (see above) and use the first option(Create workspace). Then, select the third option(Create Eclipse project). 
 
 If you are using catkin tools, you can select the first option, the other is not available(at the moment). For the other tool, only the second option can be used. 
 
